@@ -1,15 +1,12 @@
+assigning the weights to the objectives
+
 | Objectives   | Weights |
 |--------------|---------|
 | Materials    | 7       |
-
-
-
-
-assigning the weights to the objectives
 | Cost         | 5       |
 | Protection    | 9       |
 | Maintenance   | 3       |
-| Colour       | 2       |
+| Color       | 2       |
 
 
 
