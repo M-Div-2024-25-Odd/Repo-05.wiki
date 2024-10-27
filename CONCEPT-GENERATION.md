@@ -17,3 +17,4 @@
 | 3          | Collecting Water                    | Piped        | Natural      | Piped        |              |
 | 4          | Rain Water Sensing                  | Water Detector| Water Detector| Water Detector|              |
 | 5          | Notifications                       | Red Light    | Beep Sound   |              |              |
+![image](https://github.com/user-attachments/assets/85b781aa-43b5-41eb-8c5e-bb638c473adb)
