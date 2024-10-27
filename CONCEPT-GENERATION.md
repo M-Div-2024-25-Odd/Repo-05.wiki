@@ -15,13 +15,17 @@
 | 4          | Water Sensing                        | Infrared Inspection Cameras | Carbon Water Sensors  | Optical Sensors      | Water Detector   |
 
 
-| Serial No. | Subfunctions                        | Concept 1    | Concept 2    | Concept 3    | Concept 4    |
-|------------|-------------------------------------|--------------|--------------|--------------|--------------|
-| 1          | Opening and Closing of Skyguard     | Automatic    | Automated    | Automated    |              |
-| 2          | Mode of Operation                   | Wired        | Wired        | Wired        |              |
-| 3          | Collecting Water                    | Piped        | Natural      | Piped        |              |
-| 4          | Rain Water Sensing                  | Water Detector| Water Detector| Water Detector|              |
-| 5          | Notifications                       | Red Light    | Beep Sound   |              |              |
+# Concept Design
+
+| Serial No. | Subfunctions                        | Concept 1        | Concept 2        | Concept 3        | Concept 4      |
+|------------|-------------------------------------|-------------------|-------------------|-------------------|-----------------|
+| 1          | Opening and Closing of Skyguard     | Automatic          | Automated          | Automated          | Semi-Automated  |
+| 2          | Mode of Operation                   | Wired              | Wired              | Wired              | Wired           |
+| 3          | Collecting Water                    | Piped              | Natural            | Piped              | Natural         |
+| 4          | Rain Water Sensing                  | Water Detector     | Water Detector     | Water Detector     | Optical Sensor   |
+| 5          | Notifications                       | Red Light          | Beep Sound         |                     | Phone Notification |
+| 6          |                                     |                   |                   |                   |                 |
+| 7          |                                     |                   |                   |                   |                 |
 
 
 
