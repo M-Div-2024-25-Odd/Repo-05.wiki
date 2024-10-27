@@ -75,9 +75,13 @@
 | **Data**      | YES            | NO             |                  |
 | **Material**  | YES            | NO             |                  |
 
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-harvesting unit | operating unit | inter face unit
--- | -- | --
-Spatial | YES | NO
-Data | NO | NO
-Material | YES | NO
+
+
+
+
+
+|               | Interface Unit | Operating Unit | Harvesting Unit |
+|---------------|----------------|----------------|------------------|
+| **Spatial**   | YES            | NO             |                  |
+| **Data**      | YES            | NO             |                  |
+| **Material**  | YES            | NO             |                  |
