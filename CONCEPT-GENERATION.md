@@ -24,8 +24,6 @@
 | 3          | Collecting Water                    | Piped              | Natural            | Piped              | Natural         |
 | 4          | Rain Water Sensing                  | Water Detector     | Water Detector     | Water Detector     | Optical Sensor   |
 | 5          | Notifications                       | Red Light          | Beep Sound         |                     | Phone Notification |
-| 6          |                                     |                   |                   |                   |                 |
-| 7          |                                     |                   |                   |                   |                 |
 
 
 
