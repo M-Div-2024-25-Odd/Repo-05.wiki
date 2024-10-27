@@ -1,4 +1,4 @@
-assigning the weights to the objectives
+# Assigning the weights to the objectives
 
 | Objectives   | Weights |
 |--------------|---------|
@@ -10,7 +10,7 @@ assigning the weights to the objectives
 
 
 
-PUGH Chart 
+# PUGH Chart 
 | Design Objectives       | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------------|---------|-----------|-----------|-----------|-----------|
 | MATERIAL                | 7       | datum     | 0         | -         | -         |
@@ -28,7 +28,7 @@ PUGH Chart
 
 
 
-FUNCTION CLUSTERING
+# FUNCTION CLUSTERING
 ![image](https://github.com/user-attachments/assets/9369ed75-8e41-488f-b96a-17f11c927df3)
 
 
@@ -47,7 +47,7 @@ FUNCTION CLUSTERING
 
 
 
-# Subsystem Interactions
+
 
 |               | Operating Unit | Harvesting Unit | Interface Unit |
 |---------------|----------------|------------------|-----------------|
@@ -81,7 +81,3 @@ harvesting unit | operating unit | inter face unit
 Spatial | YES | NO
 Data | NO | NO
 Material | YES | NO
-
-<!--EndFragment-->
-</body>
-</html>
