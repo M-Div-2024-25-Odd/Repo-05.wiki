@@ -2,9 +2,6 @@
 ## Base
 ![image](https://github.com/user-attachments/assets/3f62f44e-03cf-4d63-b5db-bdd1ca3b3ee2)
 
-https://github.com/user-attachments/assets/38df98a3-94bb-42fa-897c-eaf227bf4e04
-
-
 ## Base
 ![image](https://github.com/user-attachments/assets/6d48824d-5d6e-43d4-9f89-40b7374309e4) 
 
