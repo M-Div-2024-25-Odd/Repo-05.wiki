@@ -8,3 +8,7 @@
 ### BUT HERE BOTH FRICTIONAL FORCES CANCEL EACH OTHER AND ONLY FORCE ACTING IS GRAVITIONAL
 ### CONVERTING TORQUE UNITS TO Kg and cm WE OBTAIN 4.2(Kg-cm)
 ### ACCORDING TO FINAL TORQUE OBTAINED NEARLY 4.2 PREFERABLE RPM WOULD WE IN RANGE(40-60)
+## BATTERY SIZING:
+## Power=2A×5V×1.2=12W 
+## I=P/V=12/5=2.4A
+ ## Based on the calculations,need a 5V power supply that can provide at least 2.4A to run the motors effectively.
